@@ -1,0 +1,23 @@
+
+# 向量库（本地数据，不应提交）
+chroma_db/
+chroma_*/
+*.sqlite3
+
+# 环境变量（绝对不能提交！）
+.env
+.env.local
+.env
+
+__pycache__/
+*.pyc
+
+
+
+# 编辑器
+.vscode/
+.idea/
+*.DS_Store
+
+# 临时文件
+tmp/
