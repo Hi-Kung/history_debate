@@ -20,6 +20,10 @@
 
 ![](img/screenshot.png)
 
+![](img/screenshot2.png)
+
+
+
 ---
 
 ## 🏗️ 项目结构
